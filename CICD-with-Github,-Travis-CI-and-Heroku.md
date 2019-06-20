@@ -95,7 +95,7 @@ Before deploying our application to Heroku, we need to login to [Heroku](https:/
 
 ![Screenshot_2](https://user-images.githubusercontent.com/42803676/59865966-f5e3ea00-93bc-11e9-959b-3e7ca579dcfc.png)
 
-Adding deploy section to the Travis configuration file:
+Adding `deploy `section to the Travis configuration file:
 
 ```
 deploy:

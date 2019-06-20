@@ -30,7 +30,7 @@ This project will use the Travis CI default, which will execute a simple pipelin
 * Executes Unit tests.
 * Deploying artifacts (Step 6).
 
-We also can use script block to customize it to run different command. Eg:
+We also can use `script `block to customize it to run different command. Eg:
 
 **.travis.yml**
 ```

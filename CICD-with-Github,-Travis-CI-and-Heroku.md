@@ -1,5 +1,10 @@
 This is the document on how we can use Github, Travis CI and Heroku for Continuous Integration and Continuous Deployment (CI/CD) of this project. 
 
+It will execute a simple pipeline that:
+* Compiles source code.
+* Executes Unit tests.
+* Deploying artifacts.
+
 **Step 1.** **Prepare Github repo**
 
 Push weather-web to Github repository.
@@ -24,11 +29,6 @@ jdk:
  - oraclejdk8
 ```
 By default, Travis will run `mvn test -B` for building the project. If Travis finds mvnw wrapper then it will run `./mvnw test -B`.
-
-This project will use the Travis CI default, which will execute a simple pipeline that:
-* Compiles source code.
-* Executes Unit tests.
-* Deploying artifacts (Step 6).
 
 We also can use `script `block to customize it to run different command. Eg:
 

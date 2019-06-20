@@ -83,13 +83,7 @@ Add the following plugin configuration to pom.xml:
 </build>
 ```
 
-**Step 5.** **Create a Procfile**
-
-Declare how we want our application executed in Procfile in the project root::
-
-`web: java $JAVA_OPTS -jar target/dependency/webapp-runner.jar --port $PORT target/*.war`
-
-**Step 6.** **Set up Heroku**
+**Step 5.** **Set up Heroku**
 
 Before deploying our application to Heroku, we need to login to [Heroku](https://www.heroku.com/) and create an application.
 
@@ -105,6 +99,9 @@ deploy:
    app: e-weather-web-demo
 ```
 
+Declare how we want our application executed in Procfile in the project root::
+
+`web: java $JAVA_OPTS -jar target/dependency/webapp-runner.jar --port $PORT target/*.war`
 
 Commit and push our modified files to GitHub. Once the build is successful and deployed on Heroku, we should be able to access our application at:
 

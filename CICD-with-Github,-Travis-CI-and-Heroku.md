@@ -28,7 +28,7 @@ By default, Travis will run `mvn test -B` for building the project. If Travis fi
 This project will use the Travis CI default, which will execute a simple pipeline that:
 * Compiles source code.
 * Executes Unit tests.
-* Deploying artifacts.
+* Deploying artifacts (Step 6).
 
 We also can use script block to customize it to run different command. Eg:
 

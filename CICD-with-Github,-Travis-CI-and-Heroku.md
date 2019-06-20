@@ -89,7 +89,7 @@ Before deploying our application to Heroku, we need to login to [Heroku](https:/
 
 ![Screenshot_2](https://user-images.githubusercontent.com/42803676/59865966-f5e3ea00-93bc-11e9-959b-3e7ca579dcfc.png)
 
-Adding `deploy `section to the Travis configuration file:
+Adding `deploy` section to the Travis configuration file:
 
 ```
 deploy:
@@ -106,5 +106,7 @@ Declare how we want our application executed in Procfile in the project root::
 Commit and push our modified files to GitHub. Once the build is successful and deployed on Heroku, we should be able to access our application at:
 
 [https://e-weather-web-demo.herokuapp.com/](https://e-weather-web-demo.herokuapp.com/)
+
+Visit [here](https://travis-ci.org/ethanbui/weather-web) to view build history.
 
 ### It’s done!

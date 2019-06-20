@@ -15,7 +15,7 @@ As Travis CI integrates with Github, we can use GitHub credentials to log in.
 
 **Step 3.** **Create the Travis Configuration**
 
-Create .travis.yml file in the project root folder with following content and push to GitHub:
+Create .travis.yml file in the project root folder with following content:
 
 **.travis.yml**
 ```

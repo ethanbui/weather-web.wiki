@@ -28,7 +28,7 @@ language: java
 jdk:
  - oraclejdk8
 ```
-By default, Travis will run `mvn test -B` for building the project. If Travis finds mvnw wrapper then it will run `./mvnw test -B`.
+By default, Travis will run `mvn test -B` for building and testing the project. If Travis finds mvnw wrapper then it will run `./mvnw test -B`.
 
 We also can use `script `block to customize it to run different command. Eg:
 
